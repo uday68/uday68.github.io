@@ -1,6 +1,6 @@
 # V Uday — Personal Portfolio & Systems Engineering Showcase
 
-Built with **Google Material Design 3 (Material You)** aesthetics, responsive typography, and direct links to audited, production-grade systems projects.
+Built with **Google Material Design 3 (Material You)** aesthetics, responsive typography, and direct links to backend, platform, and systems engineering projects.
 
 ## 🚀 Live Site & Contact
 - **Portfolio:** [https://uday68.github.io](https://uday68.github.io)
@@ -13,12 +13,12 @@ Built with **Google Material Design 3 (Material You)** aesthetics, responsive ty
 - **Styling:** Tailwind CSS & Google Fonts (`Google Sans`, `Roboto Mono`, `Roboto`)
 - **Hosting:** GitHub Pages with automated continuous deployment
 - **Showcased Projects:**
-  1. `payment-recovery-engine` (Go, Temporal, Redis) — 104 Verified Tests
+  1. `payment-recovery-engine` (Python, Go, PostgreSQL, Redis) — Merkle Audit Log & Idempotent Execution
   2. `flarehouse` (Go, ClickHouse, React 19, K8s CRD) — Platform Cell Architecture
   3. `ReleaseRail` (Go, Docker, Nginx) — Zero-Downtime Blue/Green Release Daemon
   4. `cuda-flash-attention-engine` (C++20, CUDA 12.2) — Custom SRAM Tiling & Softmax
   5. `nvaie-supportability-toolkit` (Python, K8s, Triton) — NVAIE Preflight & Diagnostic Triage
-  6. `gdc-vm-operator` (Go, Kubebuilder) — Declarative Air-Gapped K8s Operator
+  6. `gdc-vm-operator` (Go, Workqueue) — Simulated Air-Gapped VM Lifecycle Operator
   7. `cortex-edw` (Python, DuckDB, AST `sqlglot`) — Governed Analytics Platform
 
 ## 📄 License
