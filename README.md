@@ -1,6 +1,8 @@
-# V Uday — Personal Portfolio & Systems Engineering Showcase
+# V Uday — Backend & Platform Engineer
 
-Built with **Google Material Design 3 (Material You)** aesthetics, responsive typography, and direct links to backend, platform, and systems engineering projects.
+MCA '27 at NMIT Bengaluru building hands-on backend services, observability pipelines, deployment tooling, and systems software in Go, Python, PostgreSQL, Linux, and C++/CUDA — including upstream OpenTelemetry Collector Contrib work ([PR #52510](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52510)).
+
+Built with **Google Material Design 3 (Material You)** aesthetics, responsive typography, and direct links to projects and live GitHub Actions workflows.
 
 ## 🚀 Live Site & Contact
 - **Portfolio:** [https://uday68.github.io](https://uday68.github.io)

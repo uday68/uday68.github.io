@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>V Uday | Software Engineer & Systems Architect</title>
-  <meta name="description" content="Portfolio of V Uday: Software Engineer specializing in backend distributed systems, cloud infrastructure, Kubernetes operators, and hardware-accelerated computing." />
+  <title>V Uday | Backend &amp; Platform Engineer</title>
+  <meta name="description" content="Portfolio of V Uday (MCA '27, NMIT Bengaluru): Backend &amp; Platform Engineer building Go/Python services, observability pipelines, deployment tooling, and systems software." />
   
   <!-- Favicon -->
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
@@ -157,7 +157,7 @@
               <span class="w-1.5 h-1.5 rounded-full bg-[#34a853] animate-pulse mr-1"></span>Available
             </span>
           </div>
-          <span class="text-xs text-[#9aa0a6] block leading-none mt-0.5">Software Engineer</span>
+          <span class="text-xs text-[#9aa0a6] block leading-none mt-0.5">Backend &amp; Platform Engineer</span>
         </div>
       </a>
 
@@ -207,18 +207,25 @@
             <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#34a853] opacity-75"></span>
             <span class="relative inline-flex rounded-full h-2 w-2 bg-[#34a853]"></span>
           </span>
-          <span class="text-xs font-medium text-[#c4c7c5]">Open to Software Engineer & Platform Roles</span>
+          <span class="text-xs font-medium text-[#c4c7c5]">MCA &rsquo;27 @ NMIT Bengaluru &middot; Open to SWE &amp; Platform Roles</span>
         </div>
 
         <!-- Main Headline -->
         <h1 class="text-3xl sm:text-5xl lg:text-[54px] font-bold tracking-tight text-white leading-[1.12]">
-          Crafting resilient backend engines & scalable distributed platforms.
+          Building reliable backend services &amp; systems tooling.
         </h1>
 
         <!-- Subtitle -->
         <p class="text-base sm:text-lg text-[#9aa0a6] leading-relaxed max-w-2xl">
-          Hi, I'm <span class="text-white font-medium">V Uday</span>. I specialize in building deterministic distributed runtimes, Kubernetes controllers, and low-latency systems. Every engine is backed by exhaustive unit tests, strict concurrency guards, and automated CI pipelines.
+          Hi, I&rsquo;m <span class="text-white font-medium">V Uday</span> &mdash; pursuing my Master&rsquo;s (MCA &rsquo;27) at NMIT Bengaluru while building hands-on engineering systems across <span class="text-[#c4c7c5]">Go, Python, PostgreSQL, Linux, and C++/CUDA</span>. My work focuses on idempotency, failure handling, telemetry pipelines, and deployment automation &mdash; including upstream <a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52510" target="_blank" rel="noopener noreferrer" class="text-[#8ab4f8] hover:underline">OpenTelemetry Collector</a> Kafka retry investigation with <code class="font-mono text-[13px] text-[#c4c7c5]">kfake</code> integration tests.
         </p>
+
+        <!-- Focus Strip (Concrete Signals) -->
+        <div class="flex flex-wrap gap-2 text-xs font-mono text-[#c4c7c5]">
+          <span class="px-2.5 py-1 rounded-m3-sm bg-[#1a1d24] border border-white/10">Go &middot; Python &middot; PostgreSQL</span>
+          <span class="px-2.5 py-1 rounded-m3-sm bg-[#1a1d24] border border-white/10">Observability &amp; Reliability</span>
+          <span class="px-2.5 py-1 rounded-m3-sm bg-[#1a1d24] border border-white/10">OpenTelemetry PR #52510</span>
+        </div>
 
         <!-- CTAs & Action Row -->
         <div class="flex flex-wrap items-center gap-3 pt-2">
@@ -939,7 +946,7 @@
     function runCli(cmd) {
       const out = document.getElementById('cli-output');
       if (cmd === 'about') {
-        out.innerHTML = '<span class="text-[#8ab4f8]">$ cat about.txt</span><br/>V Uday | Software Engineer & Systems Architect<br/>Focus: Deterministic state machines, K8s operators, CUDA kernels.';
+        out.innerHTML = '<span class="text-[#8ab4f8]">$ cat about.txt</span><br/>V Uday | MCA \'27 @ NMIT Bengaluru | Backend & Platform Engineer<br/>Focus: Go, Python, PostgreSQL, Linux, observability, deployment tooling.<br/>OSS: OpenTelemetry Collector Contrib PR #52510 (Kafka exporter retries).';
       } else if (cmd === 'projects') {
         out.innerHTML = '<span class="text-[#8ab4f8]">$ ls -la projects/</span><br/>drwxr-xr-x payment-recovery-engine (104 tests)<br/>drwxr-xr-x ReleaseRail (Nginx zero-downtime)<br/>drwxr-xr-x cuda-flash-attention-engine (CUDA 12.2)<br/>drwxr-xr-x nvaie-supportability-toolkit (NVIDIA NVAIE & Triton)<br/>drwxr-xr-x cortex-edw (DuckDB + AST guard)';
       } else if (cmd === 'test') {
